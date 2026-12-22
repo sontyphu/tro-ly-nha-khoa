@@ -36,7 +36,7 @@ Thêm Kare AI vào ứng dụng AI bằng địa chỉ kết nối do Kare AI cu
 
 ### Cần có trên máy để ra PDF
 
-Python 3.9 trở lên và Chrome hoặc Edge. Thiếu trình duyệt thì trợ lý đưa tệp HTML để tự in ra PDF.
+Python 3.14 trở lên và Chrome hoặc Edge. Thiếu trình duyệt thì trợ lý đưa tệp HTML để tự in ra PDF.
 
 ## An toàn
 
