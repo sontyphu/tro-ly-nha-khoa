@@ -21,16 +21,21 @@ Thêm Kare AI vào ứng dụng AI bằng địa chỉ kết nối do Kare AI cu
 
 ### Bước 2. Cài trợ lý
 
-**Claude Code** - gõ hai dòng này trong khung chat:
+Máy cần có Git, tải ở https://git-scm.com
+
+**Claude Code** - mở PowerShell (Windows) hoặc Terminal (Mac), dán dòng này rồi nhấn Enter:
 
 ```
-/plugin marketplace add sontyphu/tro-ly-nha-khoa
-/plugin install tro-ly-nha-khoa@winnet-nha-khoa
+claude plugin marketplace add sontyphu/tro-ly-nha-khoa; claude plugin install tro-ly-nha-khoa@winnet-nha-khoa
 ```
 
-**Codex, Antigravity và AI chạy trên máy** - gửi cho AI câu này:
+Thấy dòng "Successfully installed plugin" là đã cài xong.
 
-> Cài skill trong thư mục `skills/tro-ly-nha-khoa` của repo https://github.com/sontyphu/tro-ly-nha-khoa vào thư mục skill của bạn.
+**Codex** - gửi cho Codex câu này, Codex hỏi quyền thì bấm đồng ý:
+
+> Tải repo https://github.com/sontyphu/tro-ly-nha-khoa về bằng git clone, rồi chép nguyên thư mục skills/tro-ly-nha-khoa vào thư mục skill của bạn.
+
+Cài xong, mở phiên mới và hỏi thử: "Hôm nay phòng khám có mấy lịch hẹn?"
 
 **AI không có mục Skills** - đưa nội dung tệp [tro-ly-nha-khoa-mot-tep.md](tro-ly-nha-khoa-mot-tep.md) vào cuộc trò chuyện, viết "Làm theo tệp này". Kết quả là bảng ngay trong hội thoại, không có PDF.
 
