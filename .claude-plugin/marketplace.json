@@ -1,0 +1,12 @@
+{
+  "name": "winnet-nha-khoa",
+  "owner": { "name": "Winnet Pro" },
+  "metadata": { "description": "Bộ trợ lý AI cho phòng khám nha" },
+  "plugins": [
+    {
+      "name": "tro-ly-nha-khoa",
+      "source": "./",
+      "description": "Trợ lý cho chủ phòng khám nha dùng Kare AI"
+    }
+  ]
+}
